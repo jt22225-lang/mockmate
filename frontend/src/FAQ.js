@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "What file types can I upload?",
-    a: "Currently MockMate supports PDF files (up to 10MB). We extract the text from your PDF and use it to generate questions. If your PDF is mostly images (e.g. a scanned textbook), the text extraction may be limited. For best results, use a text-based PDF or paste your notes directly using the text input.",
+    a: "Currently MockMate supports PDF files (up to 10MB). Your PDF is sent to the AI, which reads it directly to generate questions. Scanned or image-only PDFs haven't been tested, so for best results, use a text-based PDF or paste your notes directly using the text input.",
   },
   {
     q: "Is MockMate completely free?",

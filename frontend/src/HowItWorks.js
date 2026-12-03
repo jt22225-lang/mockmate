@@ -11,7 +11,7 @@ const steps = [
     number: "01",
     title: "Paste your notes or upload a PDF",
     body:
-      "Copy and paste your lecture notes, a textbook excerpt, or any study material directly into MockMate. Prefer a file? Upload a PDF (up to 10MB) and we'll extract the text automatically.",
+      "Copy and paste your lecture notes, a textbook excerpt, or any study material directly into MockMate. Prefer a file? Upload a PDF (up to 10MB) and the AI reads it directly to build your quiz.",
   },
   {
     emoji: "🎚️",

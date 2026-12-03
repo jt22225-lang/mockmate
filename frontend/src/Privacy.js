@@ -39,7 +39,7 @@ export default function Privacy() {
         <ul style={{ ...body, paddingLeft: "24px", marginBottom: "16px" }}>
           <li style={{ marginBottom: "8px" }}><strong>Content you provide:</strong> Text or notes you paste, or PDF files you upload. PDFs are sent to the AI as the uploaded file, which it reads directly. We do not extract the text on our servers.</li>
           <li style={{ marginBottom: "8px" }}><strong>Quiz preferences:</strong> Difficulty level (easy/medium/hard) and number of questions.</li>
-          <li style={{ marginBottom: "8px" }}><strong>Account information:</strong> When you sign up with Supabase Auth (email and password, or Google login), we receive your email address and basic profile details (e.g. name from Google login). We may later store saved quizzes or usage history if you choose to save them.</li>
+          <li style={{ marginBottom: "8px" }}><strong>Account information:</strong> When you sign up with Supabase Auth (email and password, or Google login), we receive your email address and basic profile details (e.g. name from Google login). If you choose "Save to Dashboard", we store that quiz and its score. We also store your daily streak and total quiz count. Any quiz you share is kept so anyone with the link can open it.</li>
           <li style={{ marginBottom: "8px" }}><strong>Technical information:</strong> IP address, browser type, device details, and basic usage data (anonymised where possible).</li>
         </ul>
         <p style={body}>Your uploaded notes or PDFs may occasionally contain personal details (e.g. a student's name). We treat this content carefully and only use it to create the quiz you requested.</p>
@@ -60,7 +60,7 @@ export default function Privacy() {
         <h2 style={h2s}>4. How We Share Your Information</h2>
         <p style={body}>We do not sell your data.</p>
         <ul style={{ ...body, paddingLeft: "24px", marginBottom: "16px" }}>
-          <li style={{ marginBottom: "8px" }}><strong>Anthropic (Claude AI):</strong> Your notes, or the PDF you upload, are sent to Anthropic's Claude API solely to generate the quiz. Anthropic acts as our data processor under a Data Processing Agreement. They do not use your content to train or improve their AI models. The data is retained by them only for a short period (typically up to 7 days) for safety and abuse prevention.</li>
+          <li style={{ marginBottom: "8px" }}><strong>Anthropic (Claude AI):</strong> Your notes, or the PDF you upload, are sent to Anthropic's Claude API solely to generate the quiz. Anthropic acts as our data processor under a Data Processing Agreement. They do not use this content for model training without our explicit permission. By default, they delete API inputs and outputs within 30 days. Content flagged by their safety systems can be kept for up to 2 years.</li>
           <li style={{ marginBottom: "8px" }}><strong>Supabase:</strong> Handles user accounts (email and password, or Google login) through Supabase Auth, and stores account data and saved quizzes in its database. Supabase acts as our processor.</li>
           <li style={{ marginBottom: "8px" }}><strong>Hosting &amp; technical providers:</strong> We use trusted services (mainly UK or EEA-based where possible) to run the website and backend. All are bound by strict agreements.</li>
         </ul>
